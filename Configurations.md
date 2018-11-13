@@ -8,7 +8,7 @@ which have the same name as a configuration class and create
 a map of objects of the configuration classes. 
 
 For the class mapping of data it automatically reads all json files named
-* [ModelConfig.json](../master/elastic-objects/src/main/resources/ModelConfig.json)
+* [ModelConfig.json](../blob/master/elastic-objects/src/main/resources/ModelConfig.json)
 * FieldConfig.json
 
 
