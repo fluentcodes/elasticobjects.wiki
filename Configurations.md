@@ -1,13 +1,14 @@
 [Home](Home.md)
 # Configurations
 Core of [Elastic Objects](ElasticObjects.md) is the configuration cache
-for several configuration classes.
+for the **configuration classes**.
+
 It read all json files in the classpath 
 which have the same name as a configuration class and create 
 a map of objects of the configuration classes. 
 
 For the class mapping of data it automatically reads all json files named
-* [ModelConfig.json](master/elastic-objects/src/main/resources/ModelConfig.json)
+* [ModelConfig.json](../master/elastic-objects/src/main/resources/ModelConfig.json)
 * FieldConfig.json
 
 
