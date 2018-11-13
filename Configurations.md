@@ -4,13 +4,17 @@ Core of [Elastic Objects](ElasticObjects.md) is the configuration cache
 for the **configuration classes**.
 
 It read all json files in the classpath 
-which have the same name as a configuration class and create 
+which have the same name as a configuration class. It initialize and create 
 a map of objects of the configuration classes. 
 
+Those json files correspond with the specification Sheets. 
+
+## [Models](Models)
 For the class mapping of data it automatically reads all json files named
 * [ModelConfig.json](../blob/master/elastic-objects/src/main/resources/ModelConfig.json)
-* FieldConfig.json
+* [FieldConfig.json](../blob/master/elastic-objects/src/main/resources/FieldConfig.json)
 
+## [Calls](Calls)
 
 The core package offers the following config classes and corresponding configurations. 
 A [call](Calls.md) will usually be instantiated with the **key** of a configuration.
