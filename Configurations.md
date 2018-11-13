@@ -11,9 +11,9 @@ Those json files correspond with the specification Sheets.
 
 ## [Models](Models)
 For the class mapping of data it automatically reads all json files named
-* [ModelConfig.json](../blob/master/elastic-objects/src/main/resources/ModelConfig.json): [ModelConfig](../blob/master/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/ModelConfig.java)
+* [ModelConfig.json](../blob/master/elastic-objects/src/main/resources/ModelConfig.json): [ModelConfig](../blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/ModelConfig.java)
 
-* [FieldConfig.json](../blob/master/elastic-objects/src/main/resources/FieldConfig.json): [FieldConfig](../blob/master/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/FieldConfig.java)
+* [FieldConfig.json](../blob/master/elastic-objects/src/main/resources/FieldConfig.json): [FieldConfig](../blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/FieldConfig.java)
 
 
 ## [Calls](Calls)
