@@ -13,6 +13,9 @@ JSON with the same name as the class in the classpath.
 * [Models](Models) has ModelConfig.json and Field.json
 * e.g. the XlsxCall uses XlsxConfig.json
 
+With these configuration objects it's possible to transparently trigger complex operations only with one key 
+and optional control parameter in templates and service, sharing the same calling mechanism. 
+
 There is a 1-1 correlation between the Excel Design Specification and the JSON 
 [configuration](Configurations) files. 
 
