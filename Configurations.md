@@ -1,3 +1,4 @@
+
 <p>[Home](Home)</p>
 ------------------
 Core of [Elastic Objects](ElasticObjects) is the
