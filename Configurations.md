@@ -1,6 +1,6 @@
-[Home](Home.md)
-# Configurations
-Core of [Elastic Objects](ElasticObjects.md) is the
+[Home](Home)
+------------------
+Core of [Elastic Objects](ElasticObjects) is the
 [configuration cache](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/ConfigsCache.java)
 for the **configuration classes**.
 
@@ -9,8 +9,8 @@ which have the same name as a configuration class.
 It initialize and create
 a map of objects of the configuration classes. 
 
-Those json files correspond 1 on 1 with the specification sheets in
-a build process. Json is a propriate format for computers where the
+Each entry of the json files is identical with the specification entries in the sheets of
+the build process. Json is a propriate format for computers whereas
 sheets are a propriate format for humans.
 
 In an application the cache can be included as a singelton as
@@ -50,9 +50,9 @@ The
 offers the following
 config classes and corresponding configurations.
 
-A [call](Calls.md) will usually be instantiated with the **key** of a configuration.
+A [call](Calls) will usually be instantiated with the **key** of a configuration.
 Not all classes have a json file in the main package. Not all configurations 
-have a [call](Calls.md). 
+have a [call](Calls). 
 
 * [HostConfig.json](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/resources/HostConfig.json):
  [Host configuration](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/HostConfig.java) 

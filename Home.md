@@ -1,8 +1,8 @@
 ## Elastic Objects
 
 It's build for
-* [generating](GenerateCode.md) editable code from design specification in Excel
-* implementing [webless application services](WebService.md)
+* [generating](GenerateCode) editable code from design specification in Excel
+* implementing [webless application services](WebService)
 
 It has two components
 * a generic object container called **Elastic Objects** using **Models**
@@ -10,11 +10,11 @@ It has two components
 
 Available Models and Calls are defined by configuration in 
 JSON with the same name as the class in the classpath.
-* [Models](Models.md) has ModelConfig.json and Field.json
+* [Models](Models) has ModelConfig.json and Field.json
 * e.g. the XlsxCall uses XlsxConfig.json
 
 There is a 1-1 correlation between the Excel Design Specification and the JSON 
-[configuration](Configurations.md) files. 
+[configuration](Configurations) files. 
 
 The ori
 ginal intention starting this project was generating
