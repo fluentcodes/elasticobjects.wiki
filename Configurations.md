@@ -1,18 +1,18 @@
 
-[Home](Home)
+ [Home](Home)
 ------------------
 Core of [Elastic Objects](ElasticObjects) is the
 [configuration cache](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/ConfigsCache.java)
 for the **configuration classes**.
 
-It read all json files in the classpath 
-which have the same name as a configuration class.
+When it's initated it read all json files in the classpath 
+which have the same name as the configuration class.
 It initialize and create
 a map of objects of the configuration classes. 
 
 Each entry of the json files is identical with the specification entries in the sheets of
-the build process. Json is a propriate format for computers whereas
-sheets are a propriate format for humans.
+the build process. Json is a propriate format for computers.
+Sheets are a propriate format for humans.
 
 In an application the cache can be included as a singelton as
 in the spring boot example or just static as in the
