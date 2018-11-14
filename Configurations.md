@@ -58,26 +58,51 @@ have a [call](Calls.md).
  [Host configuration](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/HostConfig.java) 
  with protocol, login and password. Base for extension of other configurations. 
 * [FileConfig.json](https://github.com/fluentcodes/elasticobjects/blob/master/test-resources/src/main/resources/FileConfig.json):
-[Text file specification](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/FileConfig.java) 
- with path extends HostConfig
+[Configuratons](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/FileConfig.java) 
+for the 
+ [FileCall](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/FileCall.java) 
+for text files with path extends HostConfig.
 * [JsonConfig.json](https://github.com/fluentcodes/elasticobjects/blob/master/test-resources/src/main/resources/JsonConfig.json):
 [Configurations](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/JsonConfig.java) 
 for 
-[JsonCall](https://github.com/fluentcodes/elasticobjects/blob/master/test-resources/src/main/java/org/fluentcods/projects/elasticobjects/calls/JsonCall.java) 
+[JsonCall](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/JsonCall.java) 
 extends FileConfig.
 * [TemplateConfig.json](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/resources/TemplateConfig.json): 
-[Configurations](https://github.com/fluentcodes/elasticobjects/blob/master/test-resources/src/main/java/org/fluentcods/projects/elasticobjects/config/TemplateConfig.java) 
+[Configurations](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/TemplateConfig.java) 
 for the 
-[TemplateCall](https://github.com/fluentcodes/elasticobjects/blob/master/test-resources/src/main/java/org/fluentcods/projects/elasticobjects/calls/TemplateCall.java) 
+[TemplateCall](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/TemplateCall.java) 
 class is an extension of FileConfigs.
-* SCSConfig.json: Simple character separated files
+* [ScsConfig.json](https://github.com/fluentcodes/elasticobjects/blob/master/test-resources/src/main/resources/ScsConfig.json): 
+[Configurations](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/ScsConfig.java) 
+for the 
+[ScsCall](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/ScsCall.java) 
+class is an extension of ListCall is for simple character separated files.
 * [ValueConfig.json](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/resources/ValueConfig.json): 
-[Configurations](https://github.com/fluentcodes/elasticobjects/blob/master/test-resources/src/main/java/org/fluentcods/projects/elasticobjects/config/ValueConfig.java)  
+[Configurations](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes//projects/elasticobjects/config/ValueConfig.java)  
 for 
-[ValueCall](https://github.com/fluentcodes/elasticobjects/blob/master/test-resources/src/main/java/org/fluentcods/projects/elasticobjects/calls/ValueCall.java) 
+[ValueCall](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes//projects/elasticobjects/calls/ValueCall.java) 
 class. Just sets a value. Should demonstrate how to write specific call classes. 
 
-## Csv
-## Excel
-
+## Csv Calls
+The  [csv package](https://github.com/fluentcodes/elasticobjects/blob/master/actions-csv) contains the 
+[Configuration](https://github.com/fluentcodes/elasticobjects/blob/master/actions-csv/src/main/java/org/fluentcodes//projects/elasticobjects/config/CsvConfig.java)  
+for 
+[CsvCall](https://github.com/fluentcodes/elasticobjects/blob/master/actions-csv/src/main/java/org/fluentcodes//projects/elasticobjects/calls/CsvCall.java) 
+ class. It extends ListCall and is similar to ScsCall beside it uses the library [openCsv](https://mvnrepository.com/artifact/com.opencsv/opencsv). 
+ 
+ It only contains some 
+[test configurations](https://github.com/fluentcodes/elasticobjects/blob/master/actions-csv/src/test/resources/CsvConfig.json).
+ 
+## Excel Calls
+The [xlsx package](https://github.com/fluentcodes/elasticobjects/blob/master/actions-xlsx) contains the 
+[Configuration](https://github.com/fluentcodes/elasticobjects/blob/master/actions-xlsx/src/main/java/org/fluentcodes//projects/elasticobjects/config/XlsxConfig.java)  
+for 
+[XlsxCall](https://github.com/fluentcodes/elasticobjects/blob/master/actions-xlsx/src/main/java/org/fluentcodes/projects/elasticobjects/calls/XlsxCall.java) 
+ class. It extends ListCall and uses uses the library [poi](https://mvnrepository.com/artifact/org.apache.poi) . 
+ 
+ It only contains some 
+[test configurations](https://github.com/fluentcodes/elasticobjects/blob/master/actions-xlsx/src/test/resources/XlsxConfig.json)
+ 
+ 
+ -----------
 [fluentcodes](http://fluentcodes.com) - [elastic objects](http://elasticobjects.com) - [mvn repository](https://mvnrepository.com/artifact/org.fluentcodes.projects.elasticobjects)
