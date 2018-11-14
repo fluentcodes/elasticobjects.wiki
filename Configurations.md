@@ -1,33 +1,83 @@
 [Home](Home.md)
 # Configurations
-Core of [Elastic Objects](ElasticObjects.md) is the configuration cache
+Core of [Elastic Objects](ElasticObjects.md) is the
+[configuration cache](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/ConfigsCache.java)
 for the **configuration classes**.
 
 It read all json files in the classpath 
-which have the same name as a configuration class. It initialize and create 
+which have the same name as a configuration class.
+It initialize and create
 a map of objects of the configuration classes. 
 
-Those json files correspond with the specification Sheets. 
+Those json files correspond 1 on 1 with the specification sheets in
+a build process. Json is a propriate format for computers where the
+sheets are a propriate format for humans.
+
+In an application the cache can be included as a singelton as
+in the spring boot example or just static as in the
+[tests](https://github.com/fluentcodes/elasticobjects/blob/master/test-resources/src/main/java/org/fluentcodes/projects/elasticobjects/test/TestObjectProvider.java#L23).
+
+A certain configution class could be accessed via
+[find](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/EOConfigsCache.java#L74)
+```
+Object config = configsCache.getConfig(ModelConfig.class, "BasicTest");
+```
+in an application.
+
+For configurations in the elastic-objects there are typed
+methods like
+[findModel](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/EOConfigsCache.java#L122)
+```
+ModelConfig config = configsCache.findModel(BasicTest.class);
+```
 
 ## [Models](Models)
-For the class mapping of data it automatically reads all json files named
-* [ModelConfig.json](../blob/master/elastic-objects/src/main/resources/ModelConfig.json): [ModelConfig](../blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/ModelConfig.java)
+For the class mapping of data the cache automatically reads
+all json files named
+* [ModelConfig.json](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/resources/ModelConfig.json):
+[ModelConfig](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/ModelConfig.java)
+offers basic access to java objects depending of its type. 
+* [FieldConfig.json](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/resources/FieldConfig.json):
+[FieldConfig](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/FieldConfig.java)
+allows the models to share common valid fields configurations
+like e.g. "description".
 
-* [FieldConfig.json](../blob/master/elastic-objects/src/main/resources/FieldConfig.json): [FieldConfig](../blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/FieldConfig.java)
+Both configurations has no related calls.
 
+## Core [Calls](Calls)
+The 
+[core package](../blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config)
+offers the following
+config classes and corresponding configurations.
 
-## [Calls](Calls)
-
-The core package offers the following config classes and corresponding configurations. 
 A [call](Calls.md) will usually be instantiated with the **key** of a configuration.
 Not all classes have a json file in the main package. Not all configurations 
 have a [call](Calls.md). 
 
-* HostConfig.json: Host configuration with protocol, login and password
-* FileConfig.json: Text file specification with path extends HostConfig
-* JsonConfig.json: Populate JsonConfigs as extensin of FileConfig with a map 
-* TemplateConfig.json: Populate TemplatesConfigs as an extension of FileConfigs.
+* [HostConfig.json](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/resources/HostConfig.json):
+ [Host configuration](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/HostConfig.java) 
+ with protocol, login and password. Base for extension of other configurations. 
+* [FileConfig.json](https://github.com/fluentcodes/elasticobjects/blob/master/test-resources/src/main/resources/FileConfig.json):
+[Text file specification](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/FileConfig.java) 
+ with path extends HostConfig
+* [JsonConfig.json](https://github.com/fluentcodes/elasticobjects/blob/master/test-resources/src/main/resources/JsonConfig.json):
+[Configurations](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/JsonConfig.java) 
+for 
+[JsonCall](https://github.com/fluentcodes/elasticobjects/blob/master/test-resources/src/main/java/org/fluentcods/projects/elasticobjects/calls/JsonCall.java) 
+extends FileConfig.
+* [TemplateConfig.json](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/resources/TemplateConfig.json): 
+[Configurations](https://github.com/fluentcodes/elasticobjects/blob/master/test-resources/src/main/java/org/fluentcods/projects/elasticobjects/config/TemplateConfig.java) 
+for the 
+[TemplateCall](https://github.com/fluentcodes/elasticobjects/blob/master/test-resources/src/main/java/org/fluentcods/projects/elasticobjects/calls/TemplateCall.java) 
+class is an extension of FileConfigs.
 * SCSConfig.json: Simple character separated files
-* ValueConfig.json: Just sets a value. 
+* [ValueConfig.json](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/resources/ValueConfig.json): 
+[Configurations](https://github.com/fluentcodes/elasticobjects/blob/master/test-resources/src/main/java/org/fluentcods/projects/elasticobjects/config/ValueConfig.java)  
+for 
+[ValueCall](https://github.com/fluentcodes/elasticobjects/blob/master/test-resources/src/main/java/org/fluentcods/projects/elasticobjects/calls/ValueCall.java) 
+class. Just sets a value. Should demonstrate how to write specific call classes. 
+
+## Csv
+## Excel
 
 [fluentcodes](http://fluentcodes.com) - [elastic objects](http://elasticobjects.com) - [mvn repository](https://mvnrepository.com/artifact/org.fluentcodes.projects.elasticobjects)
