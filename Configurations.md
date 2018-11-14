@@ -2,7 +2,7 @@
 <hr/>
 
 Core of [Elastic Objects](ElasticObjects) is the
-[configuration cache](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/ConfigsCache.java)
+[configuration cache](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/EOConfigsCache.java)
 for the **configuration classes**.
 
 When it's initated it read all json files in the classpath 
