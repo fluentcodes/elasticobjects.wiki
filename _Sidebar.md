@@ -1,4 +1,5 @@
 [Home](Home)
+* [Elastic Objects](ElasticObjects)
 * [Configurations](Configurations)
 * [Models](Models)
 * [Calls](Calls)
