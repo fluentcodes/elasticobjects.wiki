@@ -20,7 +20,7 @@ in the spring boot example or just static as in the
 A certain configution class could be accessed via
 [find](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/EOConfigsCache.java#L74)
 ```
-Object config = configsCache.getConfig(ModelConfig.class, "BasicTest");
+Object config = configsCache.find(ModelConfig.class, "BasicTest");
 ```
 in an application.
 
