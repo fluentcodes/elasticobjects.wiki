@@ -1,6 +1,5 @@
-------------------
 [Home](Home)
-------------------
+
 Core of [Elastic Objects](ElasticObjects) is the
 [configuration cache](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/ConfigsCache.java)
 for the **configuration classes**.
