@@ -23,7 +23,7 @@ public <Type>Call (final EOConfigCache eoCache, final <TypeKey> key) {
 
 Example: [FileCall](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/FileCall.java) 
 
-## Super Classes
+## Common Super Classes
 
 ### [Call.java](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/Call.java) 
 
@@ -39,6 +39,12 @@ Reason for this is that a external client, when creating a call, knows which con
 
 This class is the base foreach call offering access to some server assets like files or databases. It just initialize the 
 permission object by the values in the configuration. 
+
+### [ListCall.java](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/ListCall.java) 
+This is the basic call for list type requests. 
+* [ScsCall.java](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/ScsCall.java)
+* [CsvCall.java](https://github.com/fluentcodes/elasticobjects/blob/master/actions-csv/objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/CsvCall.java)
+* [XlsxCall.java](https://github.com/fluentcodes/elasticobjects/blob/master/actions-csv/objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/XlsxCall.java)
 
 -------------
 [fluentcodes](http://fluentcodes.com) - [elastic objects](http://elasticobjects.com) - [mvn repository](https://mvnrepository.com/artifact/org.fluentcodes.projects.elasticobjects)
