@@ -17,11 +17,28 @@ and a key.
 
 ```
 public <Type>Call (final EOConfigCache eoCache, final <TypeKey> key) {
-   super(eoCache, <Type>Config.class, key);
+   super(eoCache, key);
 }
 ```
 
 Example: [FileCall](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/FileCall.java) 
+
+## Super Classes
+
+### [Call.java](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/Call.java) 
+
+This class initialize a configuration used as base for the call via 
+[EOConfigsCache](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/EOConfigsCache.java) 
+and the key. 
+
+Some magic is here within since it looks in the configuration for the specific Call and try to get the configuration setting. Without this configuration the initialize would stop and throw an error. Same if a configuration with the key is not found. 
+
+Reason for this is that a external client, when creating a call, knows which configuration is used from this type of call. This is especially useful, when several similar call types e.g. for databases could be used. 
+
+### [CallIO.java](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/CallIO.java) 
+
+This class is the base foreach Call offering access to some server assets like files or databases. I just initialize the 
+permission object by the used configuration. 
 
 -------------
 [fluentcodes](http://fluentcodes.com) - [elastic objects](http://elasticobjects.com) - [mvn repository](https://mvnrepository.com/artifact/org.fluentcodes.projects.elasticobjects)
