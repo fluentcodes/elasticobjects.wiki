@@ -37,8 +37,8 @@ Reason for this is that a external client, when creating a call, knows which con
 
 ### [CallIO.java](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/CallIO.java) 
 
-This class is the base foreach Call offering access to some server assets like files or databases. I just initialize the 
-permission object by the used configuration. 
+This class is the base foreach call offering access to some server assets like files or databases. It just initialize the 
+permission object by the values in the configuration. 
 
 -------------
 [fluentcodes](http://fluentcodes.com) - [elastic objects](http://elasticobjects.com) - [mvn repository](https://mvnrepository.com/artifact/org.fluentcodes.projects.elasticobjects)
