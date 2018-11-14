@@ -1,5 +1,6 @@
 [Home](Home.md)
 <hr />
+
 Calls contain methods with the same signature 
 ```
 public Object <methodName>(final EO eo, final Map attributes) {
