@@ -1,2 +1,4 @@
 [Home](Home)
-* [Configurations]
+* [Configurations](Configurations)
+* [Models](Models)
+* [Calls](Calls)
