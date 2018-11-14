@@ -4,7 +4,10 @@
 [Elastic Objects](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/eo/EO.java) is the core of this project. Similar to Optional 
 it wraps java objects, but add some additional features like a name map. 
 
-It allows to add/read/remove element via path, add some sort features to objects and maps and and some [Type Information](Models). With its JSON Serialization class [EOToJSON.java]((https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/eo/EOToJSON.java) and its counterpart, the JSON DeSerialization class [JSONToEO.java]((https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/eo/JSONToEO.java) its possible 
+It allows to add/read/remove element via path, add some sort features to objects and maps and and some [Type Information](Models). With its JSON Serialization class 
+[EOToJSON.java](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/eo/EOToJSON.java) 
+and its counterpart, the JSON DeSerialization class 
+[JSONToEO.java](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/eo/JSONToEO.java) its possible 
 * looseless serialization/deserialization
 * to compare serialized JSON results on String level
 
