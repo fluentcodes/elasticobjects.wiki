@@ -6,9 +6,9 @@ Core of [Elastic Objects](ElasticObjects) is the
 for the **configuration classes**.
 
 When it's initated it read all json files in the classpath 
-which have the same name as the configuration class.
-It initialize and create
-a map of objects of the configuration classes. 
+which have the same name as the configuration class. When intialize the [ModelConfig.class](Models) it reads
+all ModelsConfig.json files provide as 
+immutable map of configuration objects. 
 
 Each entry of the json files is identical with the specification entries in the sheets of
 the build process. Json is a propriate format for computers.
