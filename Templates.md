@@ -35,10 +35,11 @@ there is a template call with a String.
 + execute with an [Elastic Object](ElasticObjects).
 
 ### Usage of a Configuration key
-
+The test
 [TemplateCallSimpleTest](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/java/org/fluentcodes/projects/elasticobjects/calls/TemplateCallSimpleTest.java#L50)
-show a more complex loading json data via call.
-The associated template is [SimpleInsertWithPathAndJson.tpl](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/resources/templates/SimpleInsertWithPathAndJson.tpl)
+show a more complex scenario: 
+The associated template [SimpleInsertWithPathAndJson.tpl](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/resources/templates/SimpleInsertWithPathAndJson.tpl)
+has a call loading a json file with 
 
 --------------
 [fluentcodes](http://fluentcodes.com) - [elastic objects](http://elasticobjects.com) - [mvn repository](https://mvnrepository.com/artifact/org.fluentcodes.projects.elasticobjects)
