@@ -1,4 +1,44 @@
-[Home](Home.md)
-# Calls
+[Home](Home) - [Calls](Calls)
+<hr/>
 
+
+## Summary
+
+A template is a text containing 
+* [Calls](Calls) with a &lt;call&gt; tag.
+* Variables from EO
+which will be interpreted when processed by 
+[TemplateCall](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/TemplateCall.java).
+
+|Description|value|
+| --- | --- |
+|super class| [CallIO.java](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/CallIO.java) |
+|configuration| [TemplateConfig.java](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/TemplateConfig.java) |
+|json configuration| [TemplateConfig.json](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/resources/TemplateConfig.json) |
+|methods|execute|
+|config key | templateKey |
+|fixed keys |
+|variable keys | content, loopPath, keep, if, path, mapPath |
+
+
+## Test Examples
+In the 
+[test](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/java/org/fluentcodes/projects/elasticobjects/calls/) 
+section there are several examples showing the usage.  
+
+### Direct Usage
+In 
+[TemplateCallSimpleTest.executeDirectContent](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/java/org/fluentcodes/projects/elasticobjects/calls/TemplateCallSimpleTest.java#L24)
+there is a template call with a String. 
++ create a new TemplateCall with configsCache
++ add a String as template via setContent
++ execute with an [Elastic Object](ElasticObjects).
+
+### Usage of a Configuration key
+
+[TemplateCallSimpleTest](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/java/org/fluentcodes/projects/elasticobjects/calls/TemplateCallSimpleTest.java#L50)
+show a more complex loading json data via call.
+The associated template is [SimpleInsertWithPathAndJson.tpl](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/resources/templates/SimpleInsertWithPathAndJson.tpl)
+
+--------------
 [fluentcodes](http://fluentcodes.com) - [elastic objects](http://elasticobjects.com) - [mvn repository](https://mvnrepository.com/artifact/org.fluentcodes.projects.elasticobjects)

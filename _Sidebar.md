@@ -3,3 +3,4 @@
 * [Configurations](Configurations)
 * [Models](Models)
 * [Calls](Calls)
+* * [TemplateCalls](Templates)
