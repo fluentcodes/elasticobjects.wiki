@@ -7,6 +7,7 @@
 A template is a text containing 
 * [calls](Calls) with &lt;call&gt; tags.
 * variables from EO with $[path].
+
 These active elements will be processed by 
 [TemplateCall](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/TemplateCall.java).
 
