@@ -38,8 +38,12 @@ there is a template call with a String.
 The test
 [TemplateCallSimpleTest](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/java/org/fluentcodes/projects/elasticobjects/calls/TemplateCallSimpleTest.java#L50)
 show a more complex scenario: 
-The associated template [SimpleInsertWithPathAndJson.tpl](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/resources/templates/SimpleInsertWithPathAndJson.tpl)
-has a call loading a json file with 
+The associated template 
+[SimpleInsertWithPathAndJson.tpl](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/resources/templates/SimpleInsertWithPathAndJson.tpl)
+contain a call reading a json file with key [SimpleInsertWithPath](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/resources/JsonConfig.json#L11).
+
+So it loads at first the json data from
+[SimpleInsertWithPath.json](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/resources/data/SimpleInsertWithPath.json).
 
 --------------
 [fluentcodes](http://fluentcodes.com) - [elastic objects](http://elasticobjects.com) - [mvn repository](https://mvnrepository.com/artifact/org.fluentcodes.projects.elasticobjects)
