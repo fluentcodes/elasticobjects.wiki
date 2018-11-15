@@ -34,7 +34,18 @@ there is a template call with a String.
 + add a String as template via setContent
 + execute with an [Elastic Object](ElasticObjects).
 
-### Usage of a Configuration key
+### With a Configuration Key
+The test
+[TemplateCallSimpleTest](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/java/org/fluentcodes/projects/elasticobjects/calls/TemplateCallSimpleTest.java#L50)
+show a more complex scenario: 
+The associated template 
+[SimpleInsertWithPathAndJson.tpl](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/resources/templates/SimpleInsertWithPathAndJson.tpl)
+contain a call reading a json file with key [SimpleInsertWithPath](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/resources/JsonConfig.json#L11).
+
+So it loads at first the json data from
+[SimpleInsertWithPath.json](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/resources/data/SimpleInsertWithPath.json).
+
+### Template Loading Data
 The test
 [TemplateCallSimpleTest](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/java/org/fluentcodes/projects/elasticobjects/calls/TemplateCallSimpleTest.java#L50)
 show a more complex scenario: 
