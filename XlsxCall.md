@@ -16,7 +16,7 @@ dependent on
 | Description | Values |
 | --- | --- |
 |super class| [ListCall.java](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/ListCall.java)|
-|configuration| [XlsxConfig.java](https://github.com/fluentcodes/elasticobjects/blob/master/actions-xlsx/src/main/java/org/fluentcodes/projects/elasticobjects/config/Xlsxonfig.java) extends [ListConfig.java](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/ListConfig.java)  |
+|configuration| [XlsxConfig.java](https://github.com/fluentcodes/elasticobjects/blob/master/actions-xlsx/src/main/java/org/fluentcodes/projects/elasticobjects/config/XlsxConfig.java) extends [ListConfig.java](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/ListConfig.java)  |
 |json configuration| [XlsxConfig.json](https://github.com/fluentcodes/elasticobjects/blob/master/actions-xlsx/src/test/resources/XlsxConfig.json) |
 |methods|read,write|
 |Config Values | xlsxKey, fileKey, sheetName |
