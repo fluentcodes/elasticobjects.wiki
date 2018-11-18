@@ -3,7 +3,7 @@
 
 
 ## Summary
-Call to read or write excel sheets with the help
+[XlsxCall](https://github.com/fluentcodes/elasticobjects/blob/master/actions-xlsx/src/main/java/org/fluentcodes/projects/elasticobjects/calls/XlsxCall.java) read or write excel sheets and map it to Elastic Objects with the help
  [poi](https://mvnrepository.com/artifact/org.apache.poi/poi).
  Since it has this external dependency it's in a separate
 package.
@@ -15,8 +15,8 @@ dependent on
 
 | Description | Values |
 | --- | --- |
-|super class| [ListCall.java](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/ListCall.java)|
-|configuration| [XlsxConfig.java](https://github.com/fluentcodes/elasticobjects/blob/master/actions-xlsx/src/main/java/org/fluentcodes/projects/elasticobjects/config/Xlsxonfig.java) extends [ListConfig.java](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/ListConfig.java)  |
+|Class| [ListCall.java](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/calls/ListCall.java)|
+|configuration| [XlsxConfig.java](https://github.com/fluentcodes/elasticobjects/blob/master/actions-xlsx/src/main/java/org/fluentcodes/projects/elasticobjects/config/XlsxConfig.java) extends [ListConfig.java](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/ListConfig.java)  |
 |json configuration| [XlsxConfig.json](https://github.com/fluentcodes/elasticobjects/blob/master/actions-xlsx/src/test/resources/XlsxConfig.json) |
 |methods|read,write|
 |Config Values | xlsxKey, fileKey, sheetName |
@@ -25,7 +25,7 @@ dependent on
 
 ## Test Examples
 In the 
-[XlsxCallTest.java](https://github.com/fluentcodes/elasticobjects/blob/master/actions-csv/src/test/java/org/fluentcodes/projects/elasticobjects/calls/XlsxCallTest.java)
+[XlsxCallTest.java](https://github.com/fluentcodes/elasticobjects/blob/master/actions-xlsx/src/test/java/org/fluentcodes/projects/elasticobjects/calls/XlsxCallTest.java)
 there are some examples showing the usage.
 
 --------------
