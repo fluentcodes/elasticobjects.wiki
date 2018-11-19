@@ -3,7 +3,8 @@
 
 
 ## Summary
-[XlsxCall](https://github.com/fluentcodes/elasticobjects/blob/master/actions-xlsx/src/main/java/org/fluentcodes/projects/elasticobjects/calls/XlsxCall.java) read or write excel sheets and map it to Elastic Objects with the help
+[XlsxCall](https://github.com/fluentcodes/elasticobjects/blob/master/actions-xlsx/src/main/java/org/fluentcodes/projects/elasticobjects/calls/XlsxCall.java)
+read or write excel sheets and map it to Elastic Objects with the help
  [poi](https://mvnrepository.com/artifact/org.apache.poi/poi).
  Since it has this external dependency it's in a separate
 package.
