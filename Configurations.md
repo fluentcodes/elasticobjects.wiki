@@ -3,7 +3,9 @@
 
 Core of [Elastic Objects](ElasticObjects) is the
 [configuration cache](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/config/EOConfigsCache.java)
-for the **configuration classes**.
+for the **configuration classes**. 
+
+It contains the knowledge about what the application knows about the structure of objects and external sources to retrieve or store. 
 
 When it's initated it read all json files in the classpath 
 which have the same name as the configuration class. When intialize the [ModelConfig.class](Models) it reads
