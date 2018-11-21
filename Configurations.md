@@ -14,6 +14,9 @@ Each entry of the json files is identical with the specification entries in the 
 the build process. Json is a propriate format for computers.
 Sheets are a propriate format for humans.
 
+![Alt text](./generate json configurations with the builder)
+<img src="./generate.svg">
+
 In an application the cache can be included as a singelton as
 in the spring boot example or just static as in the
 [tests](https://github.com/fluentcodes/elasticobjects/blob/master/test-resources/src/main/java/org/fluentcodes/projects/elasticobjects/test/TestObjectProvider.java#L23).
