@@ -26,14 +26,15 @@ but could easily added to a solution or web framework.
 ## Intentions
 ### [Generate code](GenerateCode) 
 The original intention starting Elastic Objects
-was to generate code and documentation from some
+was to generate code and documentation
+<img src="./scrubbing.jpg" width="400" padding="30" alt="code scrubbing in an agile team ;-)" align="left">
+
+from some
 meaningful design specifications in Excel.
  One can handle
  complex solution generating
  a core application
  instead of scrubbing code.
-
-<img src="./scrubbing.jpg" width="100%" padding="30" alt="code scrubbing in an agile team ;-)">
 
 
 The [template mechanism](Templates) offers
@@ -49,7 +50,8 @@ but it offers
 ### [Application Services](WebService)
 With serialization and deserialization for EO and
 to add a list of calls one can
-implement application services. With the configurations
+implement application services.
+<img src="./zeigerTelegraphSmall.png"  style="float: left; margin: 10px 15px 15px 10px;" alt="Old style communication" align="left"> With the configurations
 in json format a client know, what he can call in a
 request and what types are used in the response.
 
