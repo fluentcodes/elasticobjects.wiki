@@ -1,5 +1,5 @@
 [Home](Home)
-* [Elastic Objects](ElasticObjects)
+* [EO](ElasticObjects)
 * [Configurations](Configurations)
 * [Models](Models)
   * [ModelConfig](ModelConfig)

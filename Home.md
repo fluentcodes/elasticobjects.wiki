@@ -1,56 +1,73 @@
-## Elastic Objects
+# Elastic Objects
 
-It's build for
-* [generating](GenerateCode) editable code from design specification in Excel
-* implementing [webless application services](WebService)
+>
+>... while you're programming, you are learning. It's often the case that it can take a year of programming on a project before you understand what the best design approach should have been ...
+>
+> -- <cite>Martin Fowler</cite>
 
-It has two components
-* a generic object container called **Elastic Objects** using **Models**
-* methods using Elastic Objects as generic input parameter, called **Calls**.
 
-Available Models and Calls are defined by configuration in 
-JSON with the same name as the class in the classpath.
-* [Models](Models) has ModelConfig.json and Field.json
-* e.g. the XlsxCall uses XlsxConfig.json
+## What you find here
+The project Elastic Objects contains of two things
+* The generic object wrapper [EO](ElasticObjects)
+* Generic [Call](Calls)-classes using EO
 
-With these configuration objects it's possible to transparently trigger complex operations only with one key 
-and optional control parameter in templates and service, sharing the same calling mechanism. 
+EO is to **store** things
+and the Calls define what to **do**.
 
-There is a 1-1 correlation between the Excel Design Specification and the JSON 
-[configuration](Configurations) files. 
+EO and Calls are configured by
+[configurations](Configuration) objects
+ accessed by key from
+a caching object.
 
-The ori
-ginal intention starting this project was generating
-source code from some Excelsheets containing model properties.
-This is known as Modeldriven Architecture.
+Elastic Objects is a small application framework. This
+means it has no dependencies to other framework
+but could easily added to a solution or web framework.
 
-I always felt bored getting some specifications, implementing
-it into some target technology. In a lot of projects
- I tried to
-write some solutions to automate things.
+## Intentions
+### [Generate code](GenerateCode) 
+The original intention starting Elastic Objects
+was to generate code and documentation from some
+meaningful design specifications in Excel.
+ One can handle
+ complex solution generating
+ a core application
+ instead of scrubbing code.
 
-On the other side when working on a project with no, really bad or
-outdated specification, I always use Excel gathering informations to
-get an better overview in a human readable format.
+<img src="./scrubbing.jpg" width="100%" padding="30" alt="code scrubbing in an agile team ;-)">
 
-### Generate Code
-The code is generated with a template mechanism.
-A template should
-* load necessary data via calls
-* access data via path
 
-The result should act as a template itself
-to allow code modification
-outside the generated code.
+The [template mechanism](Templates) offers
+some specialities.
+Superficially it's just some text with
+* placeholders ($&#91;some path]) and
+* calls (&lt;call execute="TemplateCall.execute(templateKey)"/&gt;)
 
-A template is just a some text with a simple markup to "DO" something
-with focus on the resulting text.  
+but it offers
+* editable results
+* data loading by calls
 
-### Service
-With the JSON serialization one can easily implement web services.
+### [Application Services](WebService)
+With serialization and deserialization for EO and
+to add a list of calls one can
+implement application services. With the configurations
+in json format a client know, what he can call in a
+request and what types are used in the response.
+
+
+### Other Use Cases
+The core of Elastic Objects is rather small
+with no relevant dependencies and
+offers a lot of flexibility
+navigate through objects via path. 
+
+So one can use it just for some simple object compare,
+merge or transform.
 
 ### Links
+* http://alteseite.schiffshistorisches-archiv.de/uploads/media/Deckschrubben.pdf
 * https://www.heise.de/developer/artikel/Low-Code-Low-Quality-4134288.html
 * https://de.wikipedia.org/wiki/Modellgetriebene_Softwareentwicklung
+* https://levelup.gitconnected.com/how-to-use-technical-debt-in-your-favor-98bae475ba68
 
+----
 [fluentcodes](http://fluentcodes.com) - [elastic objects](http://elasticobjects.com) - [mvn repository](https://mvnrepository.com/artifact/org.fluentcodes.projects.elasticobjects)
