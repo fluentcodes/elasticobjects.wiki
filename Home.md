@@ -49,7 +49,7 @@ but it offers
 * data loading by calls
 
 ### [Application Services](WebService)
-<img src="./zeigertelegraphSmall.png" width="200" style="float: right; margin: 10px 15px 15px 10px;" alt="Old style communication" /> With serialization and deserialization for EO and
+<img src="./zeigertelegraphSmall.png" width="200" width="200" hspace="10" vspace="10" align="right" alt="Old style communication" /> With serialization and deserialization for EO and
 to add a list of calls one can
 implement application services.
 With the configurations
