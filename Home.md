@@ -29,8 +29,6 @@ but could easily added to a solution or web framework.
 The original intention starting Elastic Objects
 <img src="./scrubbing.jpg" width="200" hspace="10" vspace="10" alt="code scrubbing in an agile team ;-)" align="right">
 was to generate code and documentation
-
-
 from some
 meaningful design specifications in Excel.
  One can handle
@@ -44,9 +42,9 @@ Superficially it's just some text with
 * placeholders ($&#91;some path]) and
 * calls (&lt;call execute="TemplateCall.execute(templateKey)"/&gt;)
 
-but it offers
-* editable results
-* data loading by calls
+but
+* results could be editable and
+* data could be loaded data with calls.
 
 ### [Application Services](WebService)
 <img src="./zeigertelegraphSmall.png" width="200" width="200" hspace="10" vspace="10" align="right" alt="Old style communication" /> With serialization and deserialization for EO and
