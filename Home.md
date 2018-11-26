@@ -27,7 +27,7 @@ but could easily added to a solution or web framework.
 ### [Generate code](GenerateCode) 
 
 The original intention starting Elastic Objects
-<img src="./scrubbing.jpg" width="250" hspace="10" vspace="10" alt="code scrubbing in an agile team ;-)" align="left">
+<img src="./scrubbing.jpg" width="200" hspace="10" vspace="10" alt="code scrubbing in an agile team ;-)" align="right">
 was to generate code and documentation
 
 
@@ -50,13 +50,12 @@ but it offers
 * data loading by calls
 
 ### [Application Services](WebService)
-With serialization and deserialization for EO and
+<img src="./zeigertelegraphSmall.png" width="200" style="float: right; margin: 10px 15px 15px 10px;" alt="Old style communication" align="left" /> With serialization and deserialization for EO and
 to add a list of calls one can
 implement application services.
-<img src="./zeigertelegraphSmall.png"  style="float: left; margin: 10px 15px 15px 10px;" alt="Old style communication" align="left" /> With the configurations
+With the configurations
 in json format a client know, what he can call in a
 request and what types are used in the response.
-
 
 ### Other Use Cases
 The core of Elastic Objects is rather small
