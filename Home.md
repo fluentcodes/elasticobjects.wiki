@@ -25,9 +25,11 @@ but could easily added to a solution or web framework.
 
 ## Intentions
 ### [Generate code](GenerateCode) 
+
 The original intention starting Elastic Objects
-was to generate code and documentation
 <img src="./scrubbing.jpg" width="400" padding="30" alt="code scrubbing in an agile team ;-)" align="left">
+was to generate code and documentation
+
 
 from some
 meaningful design specifications in Excel.
@@ -36,7 +38,7 @@ meaningful design specifications in Excel.
  a core application
  instead of scrubbing code.
 
-
+<br clear="left"/>
 The [template mechanism](Templates) offers
 some specialities.
 Superficially it's just some text with
