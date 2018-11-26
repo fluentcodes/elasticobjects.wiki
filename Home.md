@@ -38,7 +38,6 @@ meaningful design specifications in Excel.
  a core application
  instead of scrubbing code.
 
-<br clear="left"/>
 The [template mechanism](Templates) offers
 some specialities.
 Superficially it's just some text with
@@ -50,7 +49,7 @@ but it offers
 * data loading by calls
 
 ### [Application Services](WebService)
-<img src="./zeigertelegraphSmall.png" width="200" style="float: right; margin: 10px 15px 15px 10px;" alt="Old style communication" align="left" /> With serialization and deserialization for EO and
+<img src="./zeigertelegraphSmall.png" width="200" style="float: right; margin: 10px 15px 15px 10px;" alt="Old style communication" /> With serialization and deserialization for EO and
 to add a list of calls one can
 implement application services.
 With the configurations
