@@ -27,7 +27,7 @@ but could easily added to a solution or web framework.
 ### [Generate code](GenerateCode) 
 
 The original intention starting Elastic Objects
-<img src="./scrubbing.jpg" width="400" padding="30" alt="code scrubbing in an agile team ;-)" align="left">
+<img src="./scrubbing.jpg" width="250" hspace="10" vspace="10" alt="code scrubbing in an agile team ;-)" align="left">
 was to generate code and documentation
 
 
@@ -53,7 +53,7 @@ but it offers
 With serialization and deserialization for EO and
 to add a list of calls one can
 implement application services.
-<img src="./zeigerTelegraphSmall.png"  style="float: left; margin: 10px 15px 15px 10px;" alt="Old style communication" align="left"> With the configurations
+<img src="./zeigertelegraphSmall.png"  style="float: left; margin: 10px 15px 15px 10px;" alt="Old style communication" align="left" /> With the configurations
 in json format a client know, what he can call in a
 request and what types are used in the response.
 
