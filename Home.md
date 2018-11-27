@@ -62,7 +62,7 @@ A rather simple example integrating elasticObjects to
 Spring boot are provided in a 
 [separate repository](https://github.com/fluentcodes/eo-example-springboot). 
 The EO endpoint is defined in 
-[]EOController.java(https://github.com/fluentcodes/eo-example-springboot/blob/master/src/main/java/org/fluentcodes/projects/elasticobjects/web/EOController.java),
+[EOController.java](https://github.com/fluentcodes/eo-example-springboot/blob/master/src/main/java/org/fluentcodes/projects/elasticobjects/web/EOController.java),
 the configuration endpoints in 
 [ConfigController.java](https://github.com/fluentcodes/eo-example-springboot/blob/master/src/main/java/org/fluentcodes/projects/elasticobjects/web/ConfigController.java).
 
