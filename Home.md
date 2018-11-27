@@ -75,12 +75,14 @@ navigate through objects via path.
 So one can use it just for some simple object compare,
 merge or transform.
 
-### Other Use Cases
+<br clear="right" />
+
 ### Links
 * http://alteseite.schiffshistorisches-archiv.de/uploads/media/Deckschrubben.pdf
 * https://www.heise.de/developer/artikel/Low-Code-Low-Quality-4134288.html
 * https://de.wikipedia.org/wiki/Modellgetriebene_Softwareentwicklung
 * https://levelup.gitconnected.com/how-to-use-technical-debt-in-your-favor-98bae475ba68
+* https://commons.wikimedia.org/w/index.php?search=Eisen+herstellung&title=Special%3ASearch&go=Go#/media/File:Fotothek_df_tg_0000590_Metallurgie_%5E_Probierkunst_%5E_Silber_%5E_Erz_%5E_Brennofen_%5E_Test_%5E_Blasebalg.jpg
 
 ----
 [fluentcodes](http://fluentcodes.com) - [elastic objects](http://elasticobjects.com) - [mvn repository](https://mvnrepository.com/artifact/org.fluentcodes.projects.elasticobjects)
