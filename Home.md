@@ -53,8 +53,10 @@ implement application services.
 With the configurations
 in json format a client know, what he can call in a
 request and what types are used in the response.
+<br clear="right" />
 
 ### Other Use Cases
+<img src="./eisenSmall.png" width="200" hspace="10" vspace="10" alt="Transforming objects ...." align="right">
 The core of Elastic Objects is rather small
 with no relevant dependencies and
 offers a lot of flexibility
