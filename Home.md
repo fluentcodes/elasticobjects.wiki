@@ -46,6 +46,10 @@ but
 * results could be editable and
 * data could be loaded data with calls.
 
+The builder I use for ElasticObjects will be provides as separate module soon. You will find one or other call comment tag within the code here e.g. 
+[EO_STATIC.java](https://github.com/fluentcodes/elasticobjects/blob/65615353f611170b1525198f1807778164ce4105/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/EO_STATIC.java#L117)
+. A builder for some SpringBoot sample application follows later. 
+
 ### [Application Services](WebService)
 <img src="./zeigertelegraphSmall.png" width="200" width="200" hspace="10" vspace="10" align="right" alt="Old style communication" /> With serialization and deserialization for EO and
 to add a list of calls one can
@@ -54,13 +58,15 @@ With the configurations
 in json format a client know, what can be called in a
 request and what types are used in the response.
 
-A still rather simple example integrating elasticObjects to 
+A rather simple example integrating elasticObjects to 
 Spring boot are provided in a 
 [separate repository](https://github.com/fluentcodes/eo-example-springboot). 
 The EO endpoint is defined in 
 []EOController.java(https://github.com/fluentcodes/eo-example-springboot/blob/master/src/main/java/org/fluentcodes/projects/elasticobjects/web/EOController.java),
 the configuration endpoints in 
 [ConfigController.java](https://github.com/fluentcodes/eo-example-springboot/blob/master/src/main/java/org/fluentcodes/projects/elasticobjects/web/ConfigController.java).
+
+One can define different endpoints if needed. The functionality is testable without any web frameworks. 
 
 <br clear="right" />
 
