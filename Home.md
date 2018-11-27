@@ -51,20 +51,31 @@ but
 to add a list of calls one can
 implement application services.
 With the configurations
-in json format a client know, what he can call in a
+in json format a client know, what can be called in a
 request and what types are used in the response.
+
+A still rather simple example integrating elasticObjects to 
+Spring boot are provided in a 
+[separate repository](https://github.com/fluentcodes/eo-example-springboot). 
+The EO endpoint is defined in 
+[]EOController.java(https://github.com/fluentcodes/eo-example-springboot/blob/master/src/main/java/org/fluentcodes/projects/elasticobjects/web/EOController.java),
+the configuration endpoints in 
+[ConfigController.java](https://github.com/fluentcodes/eo-example-springboot/blob/master/src/main/java/org/fluentcodes/projects/elasticobjects/web/ConfigController.java).
+
 <br clear="right" />
+
 
 ### Other Use Cases
 <img src="./eisenSmall.png" width="200" hspace="10" vspace="10" alt="Transforming objects ...." align="right">
-The core of Elastic Objects is rather small
-with no relevant dependencies and
+The core of Elastic Objects is rather small 
+with 240 KB and no relevant dependencies and
 offers a lot of flexibility
 navigate through objects via path. 
 
 So one can use it just for some simple object compare,
 merge or transform.
 
+### Other Use Cases
 ### Links
 * http://alteseite.schiffshistorisches-archiv.de/uploads/media/Deckschrubben.pdf
 * https://www.heise.de/developer/artikel/Low-Code-Low-Quality-4134288.html
