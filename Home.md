@@ -16,14 +16,28 @@ and the Calls define what to **do**.
 
 EO and Calls are configured by
 [configurations](Configuration) objects
- accessed by key from
+ accessed by key by
 a caching object.
 
 Elastic Objects is a small application framework. This
 means it has no dependencies to other framework
 but could easily added to a solution or web framework.
 
+## Generic Object Access
+<img src="./eisenSmall.png" width="200" hspace="10" vspace="10" alt="Transforming objects ...." align="right">
+The core of Elastic Objects is rather small
+with 240 KB and no relevant dependencies. It
+offers a lot of flexibility
+navigate through objects via path.
+
+So one can use it just for some simple object compare,
+merge or transform.
+
+<br clear="right" />
+
 ## Intentions
+
+
 ### [Generate code](GenerateCode) 
 
 The original intention starting Elastic Objects
@@ -70,18 +84,6 @@ One can define different endpoints if needed. The functionality is testable with
 
 <br clear="right" />
 
-
-### Other Use Cases
-<img src="./eisenSmall.png" width="200" hspace="10" vspace="10" alt="Transforming objects ...." align="right">
-The core of Elastic Objects is rather small 
-with 240 KB and no relevant dependencies and
-offers a lot of flexibility
-navigate through objects via path. 
-
-So one can use it just for some simple object compare,
-merge or transform.
-
-<br clear="right" />
 
 ### Links
 * http://alteseite.schiffshistorisches-archiv.de/uploads/media/Deckschrubben.pdf
