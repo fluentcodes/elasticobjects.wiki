@@ -7,12 +7,12 @@
 
 
 ## What you find here
-The project Elastic Objects contains of two things
+The project Elastic Objects contains two things
 * The generic object wrapper [EO](ElasticObjects)
 * Generic [Call](Calls)-classes using EO
 
 EO is to **store** things
-and the Calls define what to **do**.
+and the calls define what to **do**.
 
 EO and Calls are configured by
 [configurations](Configuration) objects
