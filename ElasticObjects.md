@@ -1,6 +1,6 @@
 [Home](Home.md)
 <hr/>
-
+<img src="./eisenSmall.png" width="200" hspace="10" vspace="10" alt="Transforming objects ...." align="right">
 [EO](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/eo/EO.java)
 is the core of the project ElasticObjects.
 
@@ -17,14 +17,13 @@ It allows to add/read/remove element via path, add some sort features to objects
 <i>[Test](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/java/org/fluentcodes/projects/elasticobjects/wiki/eo/SetValue.java) </i>
 
 
-
 With its [JSON serialization](EOSerialization) and
 and [ deserialization](EODeserialization) one can create solutions
 for looseless communication of applications.
 
 For this EO stores additional information like log, a list of calls or debug level to the root element.
 
-#### Compare serialized content
+### Compare serialized content
 
 The serialization and deserialization is ordered,
 so objects can be compared as String:
@@ -37,9 +36,9 @@ so objects can be compared as String:
         assertEquals(1L, eo.get("first"));
         assertEquals(mapJson, new EOToJSON().toJSON(eo));
 ```
-<i>[Test](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/java/org/fluentcodes/projects/elasticobjects/wiki/eo/Compare.java) </i>
+<i>[Test](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/java/org/fluentcodes/projects/elasticobjects/wiki/eo/CompareSerialized.java) </i>
 
-#### Convert
+### Convert
 
 One can convert different type with the map method setting a target model. It only sets
 the scalar values and convert it if possible.
@@ -61,10 +60,10 @@ be set to the subtype.
         assertEquals(BasicTest.class, child.get().getClass());
 <i>[Test](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/java/org/fluentcodes/projects/elasticobjects/wiki/eo/Convert.java) </i>
 
-##### Links
+#### Links
 * https://stackoverflow.com/questions/23414090/what-is-the-difference-between-up-casting-and-down-casting-with-respect-to-class
 
-#### Merge
+### Merge
 
 One can merge objects.
 
@@ -84,7 +83,7 @@ One can merge objects.
         assertEquals(1.1F, BT1.getTestFloat());
 <i>[Test](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/java/org/fluentcodes/projects/elasticobjects/wiki/eo/Merge.java) </i>
 
-#### Clone
+### Clone
 
 With the map functionality a complete new object is build.
 
@@ -103,6 +102,48 @@ With the map functionality a complete new object is build.
                 .set(BT1);
         Assert.assertEquals(BT1, eo2.get());
 <i>[Test](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/java/org/fluentcodes/projects/elasticobjects/wiki/eo/Clone.java) </i>
+
+### Compare
+
+The compare method compares two objects by it's scalar values. So
+different objects with the same path structure could be compared. Here
+its a map with
+[BasicTest object](https://github.com/fluentcodes/elasticobjects/blob/master/test-resources/src/main/java/org/fluentcodes/projects/elasticobjects/assets/BasicTest.java).
+
+
+         final Map map = new HashMap();
+         map.put("testString", "value");
+         final EO eo = TestObjectProvider.create();
+         eo.add().set(map);
+
+         BasicTest BT = new BasicTest();
+         BT.setTestString("value");
+         final EO eo2 = TestObjectProvider.create();
+         eo2.add().set(BT);
+
+         StringBuilder diff = new StringBuilder();
+         eo.compare(diff, eo2);
+         Assert.assertEquals("", diff.toString());
+<i>[Test](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/java/org/fluentcodes/projects/elasticobjects/wiki/eo/Compare.java) </i>
+
+The next example the testString value for the
+[BasicTest object](https://github.com/fluentcodes/elasticobjects/blob/master/test-resources/src/main/java/org/fluentcodes/projects/elasticobjects/assets/BasicTest.java)
+is set to 'value2' and the diff shows the differences:
+
+         final Map map = new HashMap();
+         map.put("testString", "value");
+         final EO eo = TestObjectProvider.create();
+         eo.add().set(map);
+
+        BasicTest BT = new BasicTest();
+        BT.setTestString("value2");
+        final EO eo2 = TestObjectProvider.create();
+        eo2.add().set(BT);
+
+        StringBuilder diff = new StringBuilder();
+        eo.compare(diff, eo2);
+        Assert.assertEquals("/testString = value: != value2\n", diff.toString());
+<i>[Test](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/test/java/org/fluentcodes/projects/elasticobjects/wiki/eo/CompareDifferent.java) </i>
 
 
 -----------------

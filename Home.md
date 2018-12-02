@@ -23,22 +23,22 @@ Elastic Objects is a small application framework. This
 means it has no dependencies to other framework
 but could easily added to a solution or web framework.
 
-## Generic Object Access
+### Generic Object Access
 <img src="./eisenSmall.png" width="200" hspace="10" vspace="10" alt="Transforming objects ...." align="right">
 The core of Elastic Objects is rather small
 with 240 KB and no relevant dependencies. It
 offers a lot of flexibility
 navigate through objects via path.
 
-So one can use it just for some simple object compare,
+So one can use [EO](ElasticObjects) for some object compare,
 merge or transform.
 
 <br clear="right" />
 
-## Intentions
+### Intentions
 
 
-### [Generate code](GenerateCode) 
+#### [Generate code](GenerateCode)
 
 The original intention starting Elastic Objects
 <img src="./scrubbing.jpg" width="200" hspace="10" vspace="10" alt="code scrubbing in an agile team ;-)" align="right">
@@ -64,7 +64,7 @@ The builder I use for ElasticObjects will be provides as separate module soon. Y
 [EO_STATIC.java](https://github.com/fluentcodes/elasticobjects/blob/65615353f611170b1525198f1807778164ce4105/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/EO_STATIC.java#L117)
 . A builder for some SpringBoot sample application follows later. 
 
-### [Application Services](WebService)
+#### [Application Services](WebService)
 <img src="./zeigertelegraphSmall.png" width="200" width="200" hspace="10" vspace="10" align="right" alt="Old style communication" /> With serialization and deserialization for EO and
 to add a list of calls one can
 implement application services.
