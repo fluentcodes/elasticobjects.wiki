@@ -1,6 +1,7 @@
 [Home](Home.md)
 <hr/>
 <img src="./eisenSmall.png" width="200" hspace="10" vspace="10" alt="Transforming objects ...." align="right">
+
 [EO](https://github.com/fluentcodes/elasticobjects/blob/master/elastic-objects/src/main/java/org/fluentcodes/projects/elasticobjects/eo/EO.java)
 is the core of the project ElasticObjects.
 
