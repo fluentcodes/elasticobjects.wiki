@@ -1,5 +1,7 @@
 [Home](Home)
 * [EO](ElasticObjects)
+  * [EO Serialization](EOSerialization)
+  * [EO Deerialization](EODeserialization)
 * [Configurations](Configurations)
 * [Models](Models)
   * [ModelConfig](ModelConfig)
