@@ -1,9 +1,9 @@
 # Elastic Objects
 
 >
->... while you're programming, you are learning. It's often the case that it can take a year of programming on a project before you understand what the best design approach should have been ...
+>A good architecture allows decisions to be deferred!
 >
-> -- <cite>Martin Fowler</cite>
+> -- <cite>Uncle Bob Martin</cite>
 
 
 ## Intention

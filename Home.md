@@ -9,15 +9,14 @@
 ## What you find here
 The project Elastic Objects contains of two things
 * The generic object wrapper [EO](ElasticObjects)
-* Generic [Call](Calls)-classes using EO
+* Generic [Call](Calls)-classes with methods using [EO](ElasticObjects) as input
 
-EO is to **store** things
-and the Calls define what to **do**.
+EO is to **store** and **access** things via path like a kind of drive. The value type references
+via named
+by Model and Field [configurations](Configuration).
 
-EO and Calls are configured by
-[configurations](Configuration) objects
- accessed by key by
-a caching object.
+The Calls define what to **do**. The methods read or write data to [EO](ElasticObjects).
+The properties of a call are referenced via name to a [configurations](Configuration).
 
 Elastic Objects is a small application framework. This
 means it has no dependencies to other framework
