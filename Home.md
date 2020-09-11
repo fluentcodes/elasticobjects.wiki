@@ -14,12 +14,12 @@ beans with an execution method which can be arbitrary composed. They
 called **Calls**.
 
 Some working editable examples of diffent you can find on
-[elasticobjects.org](http://www.elasticobjects.org/examples/ExamplesStart.html)
-which itself is build by generic spring boot endpoints and EO.
+[ElasticObjects.org](http://www.elasticobjects.org/examples/ExamplesStart.html)
+which itself is build by one generic spring boot endpoint and EO.
 
 A simple example where you can edit it's structure:
-<script>document.write('test');</script>
 
+```
 <form action="http://www.elasticobjects.org/eo-form" method="post">
      <textarea name="eo">{
   "(Double)source":1,
@@ -29,7 +29,7 @@ A simple example where you can edit it's structure:
 }</textarea>
   <input type="submit" value="post"/>
 </form>
-
+```
 Here you can edit
 * the value of source
 * the fieldName of target
